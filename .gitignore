@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ========================
+# UkiTools project ignores
+# ========================
+
+# ODA source databases (user data)
+oda/
+
+# Download task database (auto-generated)
+task.db
+
+# Partial download temp files
+*.tmp
+
+# CodeBuddy
+.codebuddy/
