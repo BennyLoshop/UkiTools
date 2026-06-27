@@ -28,7 +28,7 @@ from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad, unpad
 
 # ======================== 配置 ========================
-API_HOST = "http://sxz.api.zykj.org"
+API_HOST = "http://localhost:8880"
 OUTPUT_DIR = "oda"
 MAX_WORKERS = 3                 # 并发线程数
 RATE_DELAY = 0.1                # 每个请求的最短间隔（秒）
