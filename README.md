@@ -11,6 +11,7 @@
 | `fetch_notes_offline.py` | 从服务器拉取全部笔记元数据 | 用户名/密码 | `oda/*.db` |
 | `download_notes_files.py` | 根据 db 下载截图和原图 | `oda/*.db` | `downloads/` 文件夹 |
 | `local_api_server.py` | 用本地 db 模拟云笔记 API | `oda/*.db` | HTTP 服务 (端口 8880) |
+| `uki_tools/` (Flutter) | Android 三合一工具 | 用户名/密码 | `oda/*.db` + `downloads/` + 服务
 
 ---
 
@@ -205,6 +206,40 @@ pip install nuitka
 | `fileId` | TEXT | 资源标识 |
 | `fileName` | TEXT | 资源名 |
 | `full_json` | TEXT | 完整原始 JSON（含 `ossImageUrl`, `md5`） |
+
+---
+
+## Android 三合一工具 (Flutter)
+
+`uki_tools/` 目录包含一个 Flutter Android App，将三个功能整合到一个应用中：
+
+| 标签 | 功能 |
+|---|---|
+| **抓取** | 登录 API → 下载全部笔记元数据到 SQLite |
+| **下载** | 批量下载截图和原图到设备存储 |
+| **服务** | 启动本地 HTTP 服务器模拟云端 API |
+
+### 开发运行
+
+```bash
+cd uki_tools
+flutter pub get
+flutter run
+```
+
+### 编译 APK
+
+```bash
+cd uki_tools
+flutter build apk --release
+```
+
+产物：`build/app/outputs/flutter-apk/app-release.apk`
+
+### 权限
+
+- `INTERNET` — 访问 API 和下载文件
+- `STORAGE` — 保存下载文件
 
 ---
 

@@ -232,3 +232,46 @@ task.db
 
 # CodeBuddy
 .codebuddy/
+
+# ========================
+# Flutter / Dart
+# ========================
+uki_tools/build/
+uki_tools/.dart_tool/
+uki_tools/.flutter-plugins
+uki_tools/.flutter-plugins-dependencies
+uki_tools/.packages
+uki_tools/.pub-cache/
+uki_tools/.pub/
+
+# Android
+uki_tools/android/app/build/
+uki_tools/android/.gradle/
+uki_tools/android/local.properties
+uki_tools/android/key.properties
+
+# IDE / Editor
+uki_tools/.idea/
+uki_tools/.vscode/
+uki_tools/*.iml
+
+# iOS
+uki_tools/ios/Pods/
+uki_tools/ios/.symlinks/
+uki_tools/ios/Flutter/App.framework
+uki_tools/ios/Flutter/Flutter.framework
+uki_tools/ios/Flutter/Generated.xcconfig
+
+# Windows
+uki_tools/windows/flutter/ephemeral/
+uki_tools/windows/flutter/generated_plugin_registrant.cc
+uki_tools/windows/flutter/generated_plugins.cmake
+
+# macOS
+uki_tools/macos/Flutter/ephemeral/
+uki_tools/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Linux
+uki_tools/linux/flutter/ephemeral/
+uki_tools/linux/flutter/generated_plugin_registrant.cc
+uki_tools/linux/flutter/generated_plugins.cmake
